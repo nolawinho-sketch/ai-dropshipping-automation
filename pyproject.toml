@@ -1,7 +1,7 @@
 [project]
-name = "ai-dropshipping-automation"
+name = "droppilot-ai"
 version = "0.1.0"
-description = "A simple Python agent for dropshipping content generation"
+description = "A simple Python agent for dropshipping content generation and store launch workflows"
 requires-python = ">=3.11"
 
 [tool.pytest.ini_options]

@@ -1,5 +1,5 @@
-# ai-dropshipping-automation
-AI Dropshipping is an e-commerce automation project that uses artificial intelligence to streamline product research, supplier discovery, product description generation, marketing content creation, and store management for dropshipping businesses.
+# DropPilot AI
+DropPilot AI is an e-commerce automation project that uses artificial intelligence to streamline product research, supplier discovery, product description generation, marketing content creation, and store management for dropshipping businesses.
 
 ## MVP starter
 This repository now includes a lightweight starter for running your business from the terminal:
